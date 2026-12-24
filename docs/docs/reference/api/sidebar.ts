@@ -164,6 +164,12 @@ const sidebar: SidebarsConfig = {
         },
         {
           type: "doc",
+          id: "reference/api/revoke-all-organization-api-keys",
+          label: "Revoke All Organization Api Keys",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
           id: "reference/api/create-workspace",
           label: "Create Workspace",
           className: "api-method post",
@@ -320,6 +326,70 @@ const sidebar: SidebarsConfig = {
           type: "doc",
           id: "reference/api/delete-api-key",
           label: "Delete Api Key",
+          className: "api-method delete",
+        },
+        {
+          type: "doc",
+          id: "reference/api/revoke-all-api-keys",
+          label: "Revoke All Api Keys",
+          className: "api-method post",
+        },
+      ],
+    },
+    {
+      type: "category",
+      label: "Service Accounts",
+      link: {
+        type: "doc",
+        id: "reference/api/service-accounts",
+      },
+      items: [
+        {
+          type: "doc",
+          id: "reference/api/create-service-account",
+          label: "Create Service Account",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/query-service-accounts",
+          label: "Query Service Accounts",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/fetch-service-account",
+          label: "Fetch Service Account",
+          className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "reference/api/edit-service-account",
+          label: "Edit Service Account",
+          className: "api-method put",
+        },
+        {
+          type: "doc",
+          id: "reference/api/delete-service-account",
+          label: "Delete Service Account",
+          className: "api-method delete",
+        },
+        {
+          type: "doc",
+          id: "reference/api/create-service-account-key",
+          label: "Create Service Account Key",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/list-service-account-keys",
+          label: "List Service Account Keys",
+          className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "reference/api/delete-service-account-key",
+          label: "Delete Service Account Key",
           className: "api-method delete",
         },
       ],
@@ -502,6 +572,12 @@ const sidebar: SidebarsConfig = {
         },
         {
           type: "doc",
+          id: "reference/api/query-workflow-revision-requirements",
+          label: "Query Workflow Revision Requirements",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
           id: "reference/api/query-workflow-revisions",
           label: "Query Workflow Revisions",
           className: "api-method post",
@@ -526,9 +602,45 @@ const sidebar: SidebarsConfig = {
         },
         {
           type: "doc",
+          id: "reference/api/preview-agent-template-export",
+          label: "Preview Export",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/export-agent-template",
+          label: "Export Template",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/validate-agent-template",
+          label: "Validate Template",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/query-agent-templates",
+          label: "Query Templates",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/scan-agent-template-source",
+          label: "Scan Template Source",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
           id: "reference/api/load-agent-template",
           label: "Load Template",
           className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/fetch-agent-template",
+          label: "Fetch Template",
+          className: "api-method get",
         },
         {
           type: "doc",
@@ -1582,6 +1694,22 @@ const sidebar: SidebarsConfig = {
     },
     {
       type: "category",
+      label: "Services",
+      link: {
+        type: "doc",
+        id: "reference/api/services",
+      },
+      items: [
+        {
+          type: "doc",
+          id: "reference/api/invoke-service",
+          label: "Invoke Service",
+          className: "api-method post",
+        },
+      ],
+    },
+    {
+      type: "category",
       label: "Annotations",
       link: {
         type: "doc",
@@ -2250,14 +2378,20 @@ const sidebar: SidebarsConfig = {
       items: [
         {
           type: "doc",
+          id: "reference/api/create-secret",
+          label: "Create Secret",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
           id: "reference/api/list-secrets",
           label: "List Secrets",
           className: "api-method get",
         },
         {
           type: "doc",
-          id: "reference/api/create-secret",
-          label: "Create Secret",
+          id: "reference/api/resolve-secrets",
+          label: "Resolve Secrets",
           className: "api-method post",
         },
         {
@@ -2277,6 +2411,18 @@ const sidebar: SidebarsConfig = {
           id: "reference/api/delete-secret",
           label: "Delete Secret",
           className: "api-method delete",
+        },
+        {
+          type: "doc",
+          id: "reference/api/set-secret-projects",
+          label: "Set Secret Projects",
+          className: "api-method put",
+        },
+        {
+          type: "doc",
+          id: "reference/api/set-subscription-token",
+          label: "Set Subscription Token",
+          className: "api-method put",
         },
         {
           type: "doc",
@@ -2380,12 +2526,6 @@ const sidebar: SidebarsConfig = {
         },
         {
           type: "doc",
-          id: "reference/api/callback-tool-connection",
-          label: "Callback Connection",
-          className: "api-method get",
-        },
-        {
-          type: "doc",
           id: "reference/api/fetch-tool-connection",
           label: "Get Connection",
           className: "api-method get",
@@ -2406,6 +2546,12 @@ const sidebar: SidebarsConfig = {
           type: "doc",
           id: "reference/api/revoke-tool-connection",
           label: "Revoke Connection",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/make-default-tool-connection",
+          label: "Make Default Connection",
           className: "api-method post",
         },
         {
@@ -2436,12 +2582,6 @@ const sidebar: SidebarsConfig = {
         id: "reference/api/triggers",
       },
       items: [
-        {
-          type: "doc",
-          id: "reference/api/ingest-composio-event",
-          label: "Ingest Composio Event",
-          className: "api-method post",
-        },
         {
           type: "doc",
           id: "reference/api/list-trigger-providers",
@@ -2664,30 +2804,6 @@ const sidebar: SidebarsConfig = {
       items: [
         {
           type: "doc",
-          id: "reference/api/ingest-slack-event",
-          label: "Ingest Slack Event",
-          className: "api-method post",
-        },
-        {
-          type: "doc",
-          id: "reference/api/ingest-telegram-event",
-          label: "Ingest Telegram Event",
-          className: "api-method post",
-        },
-        {
-          type: "doc",
-          id: "reference/api/verify-whatsapp-webhook",
-          label: "Verify Whatsapp Webhook",
-          className: "api-method get",
-        },
-        {
-          type: "doc",
-          id: "reference/api/ingest-whatsapp-event",
-          label: "Ingest Whatsapp Event",
-          className: "api-method post",
-        },
-        {
-          type: "doc",
           id: "reference/api/ingest-bridge-event",
           label: "Ingest Bridge Event",
           className: "api-method post",
@@ -2697,6 +2813,42 @@ const sidebar: SidebarsConfig = {
           id: "reference/api/ingest-agenta-event",
           label: "Ingest Agenta Event",
           className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/ingest-embed-event",
+          label: "Ingest Embed Event",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/fetch-embed-config",
+          label: "Fetch Embed Config",
+          className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "reference/api/list-embed-conversations",
+          label: "List Embed Conversations",
+          className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "reference/api/read-embed-conversation",
+          label: "Read Embed Conversation",
+          className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "reference/api/stream-embed-conversation",
+          label: "Stream Embed Conversation",
+          className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "reference/api/download-embed-file",
+          label: "Download Embed File",
+          className: "api-method get",
         },
         {
           type: "doc",
@@ -2720,12 +2872,6 @@ const sidebar: SidebarsConfig = {
           type: "doc",
           id: "reference/api/install-slack-connection",
           label: "Install Slack Connection",
-          className: "api-method get",
-        },
-        {
-          type: "doc",
-          id: "reference/api/slack-install-callback",
-          label: "Slack Install Callback",
           className: "api-method get",
         },
         {
@@ -2775,6 +2921,18 @@ const sidebar: SidebarsConfig = {
           id: "reference/api/fetch-channel-connection-setup",
           label: "Fetch Channel Connection Setup",
           className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "reference/api/query-channel-people",
+          label: "Query Channel People",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/refresh-channel-people",
+          label: "Refresh Channel People",
+          className: "api-method post",
         },
         {
           type: "doc",
@@ -3018,13 +3176,13 @@ const sidebar: SidebarsConfig = {
           type: "doc",
           id: "reference/api/set-session-stream-header",
           label: "Set Session Stream Header",
-          className: "api-method post",
+          className: "api-method put",
         },
         {
           type: "doc",
           id: "reference/api/set-session-stream-header",
           label: "Set Session Stream Header",
-          className: "api-method put",
+          className: "api-method post",
         },
         {
           type: "doc",
@@ -3118,6 +3276,12 @@ const sidebar: SidebarsConfig = {
         },
         {
           type: "doc",
+          id: "reference/api/upload-session-cwd-file",
+          label: "Upload Session Cwd File",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
           id: "reference/api/upload-session-mount-file",
           label: "Upload Session Mount File",
           className: "api-method post",
@@ -3148,6 +3312,12 @@ const sidebar: SidebarsConfig = {
         },
         {
           type: "doc",
+          id: "reference/api/mark-records-incomplete",
+          label: "Mark Records Incomplete",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
           id: "reference/api/append-turn",
           label: "Append Turn",
           className: "api-method post",
@@ -3169,6 +3339,12 @@ const sidebar: SidebarsConfig = {
           id: "reference/api/fetch-turn",
           label: "Fetch Turn",
           className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "reference/api/query-session-feedback",
+          label: "Query Session Feedback",
+          className: "api-method post",
         },
         {
           type: "doc",
@@ -3290,6 +3466,12 @@ const sidebar: SidebarsConfig = {
           type: "doc",
           id: "reference/api/query-mounts",
           label: "Query Mounts",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/sign-mount-credentials-by-slug",
+          label: "Sign Mount Credentials By Slug",
           className: "api-method post",
         },
         {
@@ -3516,12 +3698,6 @@ const sidebar: SidebarsConfig = {
         },
         {
           type: "doc",
-          id: "reference/api/sso-callback-redirect",
-          label: "Sso Callback Redirect",
-          className: "api-method get",
-        },
-        {
-          type: "doc",
           id: "reference/api/check-permissions",
           label: "Check Permissions",
           className: "api-method get",
@@ -3544,12 +3720,6 @@ const sidebar: SidebarsConfig = {
       items: [
         {
           type: "doc",
-          id: "reference/api/handle-events",
-          label: "Handle Events",
-          className: "api-method post",
-        },
-        {
-          type: "doc",
           id: "reference/api/create-portal",
           label: "Create Portal User Route",
           className: "api-method post",
@@ -3559,6 +3729,24 @@ const sidebar: SidebarsConfig = {
           id: "reference/api/create-checkout",
           label: "Create Checkout User Route",
           className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/create-top-up-checkout",
+          label: "Create Top Up Checkout User Route",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/fetch-top-up-packs",
+          label: "Fetch Top Up Packs User Route",
+          className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "reference/api/fetch-top-up-purchase",
+          label: "Fetch Top Up Purchase User Route",
+          className: "api-method get",
         },
         {
           type: "doc",
@@ -3601,160 +3789,6 @@ const sidebar: SidebarsConfig = {
           id: "reference/api/fetch-billing-pricing",
           label: "Fetch Pricing",
           className: "api-method get",
-        },
-      ],
-    },
-    {
-      type: "category",
-      label: "Admin",
-      link: {
-        type: "doc",
-        id: "reference/api/admin",
-      },
-      items: [
-        {
-          type: "doc",
-          id: "reference/api/create-accounts-admin-accounts-post",
-          label: "Create accounts",
-          className: "api-method post",
-        },
-        {
-          type: "doc",
-          id: "reference/api/delete-accounts-admin-accounts-delete",
-          label: "Delete accounts",
-          className: "api-method delete",
-        },
-        {
-          type: "doc",
-          id: "reference/api/create-simple-accounts-admin-simple-accounts-post",
-          label: "Create simple accounts",
-          className: "api-method post",
-        },
-        {
-          type: "doc",
-          id: "reference/api/delete-simple-accounts-admin-simple-accounts-delete",
-          label: "Delete simple accounts",
-          className: "api-method delete",
-        },
-        {
-          type: "doc",
-          id: "reference/api/create-user-admin-simple-accounts-users-post",
-          label: "Create users",
-          className: "api-method post",
-        },
-        {
-          type: "doc",
-          id: "reference/api/delete-user-admin-simple-accounts-users-user-id-delete",
-          label: "Delete user",
-          className: "api-method delete",
-        },
-        {
-          type: "doc",
-          id: "reference/api/create-user-identity-admin-simple-accounts-users-identities-post",
-          label: "Create user identities",
-          className: "api-method post",
-        },
-        {
-          type: "doc",
-          id: "reference/api/delete-user-identity-admin-simple-accounts-users-user-id-identities-identity-id-delete",
-          label: "Delete user identity",
-          className: "api-method delete",
-        },
-        {
-          type: "doc",
-          id: "reference/api/create-organization-admin-simple-accounts-organizations-post",
-          label: "Create organizations",
-          className: "api-method post",
-        },
-        {
-          type: "doc",
-          id: "reference/api/delete-organization-admin-simple-accounts-organizations-organization-id-delete",
-          label: "Delete organization",
-          className: "api-method delete",
-        },
-        {
-          type: "doc",
-          id: "reference/api/create-organization-membership-admin-simple-accounts-organizations-memberships-post",
-          label: "Create organization memberships",
-          className: "api-method post",
-        },
-        {
-          type: "doc",
-          id: "reference/api/delete-organization-membership-admin-simple-accounts-organizations-organization-id-memberships-membership-id-delete",
-          label: "Delete organization membership",
-          className: "api-method delete",
-        },
-        {
-          type: "doc",
-          id: "reference/api/create-workspace-admin-simple-accounts-workspaces-post",
-          label: "Create workspaces",
-          className: "api-method post",
-        },
-        {
-          type: "doc",
-          id: "reference/api/delete-workspace-admin-simple-accounts-workspaces-workspace-id-delete",
-          label: "Delete workspace",
-          className: "api-method delete",
-        },
-        {
-          type: "doc",
-          id: "reference/api/create-workspace-membership-admin-simple-accounts-workspaces-memberships-post",
-          label: "Create workspace memberships",
-          className: "api-method post",
-        },
-        {
-          type: "doc",
-          id: "reference/api/delete-workspace-membership-admin-simple-accounts-workspaces-workspace-id-memberships-membership-id-delete",
-          label: "Delete workspace membership",
-          className: "api-method delete",
-        },
-        {
-          type: "doc",
-          id: "reference/api/create-project-admin-simple-accounts-projects-post",
-          label: "Create projects",
-          className: "api-method post",
-        },
-        {
-          type: "doc",
-          id: "reference/api/delete-project-admin-simple-accounts-projects-project-id-delete",
-          label: "Delete project",
-          className: "api-method delete",
-        },
-        {
-          type: "doc",
-          id: "reference/api/create-project-membership-admin-simple-accounts-projects-memberships-post",
-          label: "Create project memberships",
-          className: "api-method post",
-        },
-        {
-          type: "doc",
-          id: "reference/api/delete-project-membership-admin-simple-accounts-projects-project-id-memberships-membership-id-delete",
-          label: "Delete project membership",
-          className: "api-method delete",
-        },
-        {
-          type: "doc",
-          id: "reference/api/create-api-key-admin-simple-accounts-api-keys-post",
-          label: "Create API keys",
-          className: "api-method post",
-        },
-        {
-          type: "doc",
-          id: "reference/api/delete-api-key-admin-simple-accounts-api-keys-api-key-id-delete",
-          label: "Delete API key",
-          className: "api-method delete",
-        },
-        {
-          type: "doc",
-          id: "reference/api/reset-password-admin-simple-accounts-reset-password-post",
-          label: "Reset user password",
-          className: "api-method post",
-        },
-        {
-          type: "doc",
-          id: "reference/api/transfer-ownership-admin-simple-accounts-transfer-ownership-post",
-          label: "Transfer organization ownership",
-          className: "api-method post",
         },
       ],
     },
@@ -3852,6 +3886,24 @@ const sidebar: SidebarsConfig = {
     },
     {
       type: "category",
+      label: "Wallets",
+      items: [
+        {
+          type: "doc",
+          id: "reference/api/fetch-wallet-summary",
+          label: "Fetch Summary",
+          className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "reference/api/query-wallet-usage",
+          label: "Query Usage",
+          className: "api-method post",
+        },
+      ],
+    },
+    {
+      type: "category",
       label: "Events",
       items: [
         {
@@ -3931,6 +3983,42 @@ const sidebar: SidebarsConfig = {
           id: "reference/api/query-registry-skills",
           label: "Query Registry Skills",
           className: "api-method post",
+        },
+      ],
+    },
+    {
+      type: "category",
+      label: "Account Choices",
+      items: [
+        {
+          type: "doc",
+          id: "reference/api/upsert-account-choice",
+          label: "Upsert Account Choice",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/query-account-choices",
+          label: "Query Account Choices",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/resolve-account-choices",
+          label: "Resolve Account Choices",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/fetch-account-choice",
+          label: "Fetch Account Choice",
+          className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "reference/api/delete-account-choice",
+          label: "Delete Account Choice",
+          className: "api-method delete",
         },
       ],
     },
@@ -4048,6 +4136,12 @@ const sidebar: SidebarsConfig = {
         },
         {
           type: "doc",
+          id: "reference/api/record-mcp-endpoint-check",
+          label: "Record Endpoint Check",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
           id: "reference/api/connect-mcp-endpoint",
           label: "Connect Endpoint",
           className: "api-method post",
@@ -4057,6 +4151,138 @@ const sidebar: SidebarsConfig = {
           id: "reference/api/disconnect-mcp-endpoint",
           label: "Disconnect Endpoint",
           className: "api-method delete",
+        },
+        {
+          type: "doc",
+          id: "reference/api/fetch-mcp-connect-attempt",
+          label: "Fetch Connect Attempt",
+          className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "reference/api/cancel-mcp-connect-attempt",
+          label: "Cancel Connect Attempt",
+          className: "api-method delete",
+        },
+      ],
+    },
+    {
+      type: "category",
+      label: "Instance",
+      items: [
+        {
+          type: "doc",
+          id: "reference/api/fetch-instance-telemetry",
+          label: "Fetch Instance Telemetry",
+          className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "reference/api/fetch-instance-license",
+          label: "Fetch Instance License",
+          className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "reference/api/activate-instance-license",
+          label: "Activate Instance License",
+          className: "api-method put",
+        },
+        {
+          type: "doc",
+          id: "reference/api/fetch-license-usage",
+          label: "Fetch License Usage",
+          className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "reference/api/create-instance-registration",
+          label: "Create Instance Registration",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/dismiss-instance-registration-offer",
+          label: "Dismiss Instance Registration Offer",
+          className: "api-method post",
+        },
+      ],
+    },
+    {
+      type: "category",
+      label: "Sharing",
+      items: [
+        {
+          type: "doc",
+          id: "reference/api/fetch-agent-sharing",
+          label: "Fetch Agent Sharing",
+          className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "reference/api/set-agent-visibility",
+          label: "Set Agent Visibility",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/transfer-agent",
+          label: "Transfer Agent",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/take-agent-ownership",
+          label: "Take Agent Ownership",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/fetch-session-sharing",
+          label: "Fetch Session Sharing",
+          className: "api-method get",
+        },
+        {
+          type: "doc",
+          id: "reference/api/upsert-session-grant",
+          label: "Upsert Session Grant",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/revoke-session-grant",
+          label: "Revoke Session Grant",
+          className: "api-method delete",
+        },
+        {
+          type: "doc",
+          id: "reference/api/set-session-visibility",
+          label: "Set Session Visibility",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/restrict-session-to-owner",
+          label: "Restrict Session To Owner",
+          className: "api-method post",
+        },
+        {
+          type: "doc",
+          id: "reference/api/query-sharing-members",
+          label: "Query Sharing Members",
+          className: "api-method post",
+        },
+      ],
+    },
+    {
+      type: "category",
+      label: "Releases",
+      items: [
+        {
+          type: "doc",
+          id: "reference/api/fetch-instance-releases",
+          label: "Fetch Instance Releases",
+          className: "api-method get",
         },
       ],
     },
